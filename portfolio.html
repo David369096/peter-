@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Projects</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">PETROS</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="home.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="portfolio.html" class="active">PORTFOLIO</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle"><i class="fas fa-moon"></i></button>
+    </header>
+
+    <main class="page-section">
+        <div style="text-align: center; width: 100%; margin-bottom: 40px;">
+            <h2>MY WORK</h2>
+            <h1>Recent Projects</h1>
+        </div>
+
+        <div class="portfolio-grid">
+            <div class="project-card">
+                <img src="ecommerce.jpg" alt="Project 1">
+                <div class="project-info">
+                    <h3>E-Commerce Platform</h3>
+                    <p>A full-stack e-commerce solution built with React and Node.js.</p>
+                    <a href="#" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.8rem;">View Project</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="taskmanagement.jpg" alt="Project 2">
+                <div class="project-info">
+                    <h3>Task Management App</h3>
+                    <p>A productivity tool designed to help teams track progress seamlessly.</p>
+                    <a href="#" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.8rem;">View Project</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="weather.jpg" alt="Project 3">
+                <div class="project-info">
+                    <h3>Weather Dashboard</h3>
+                    <p>A responsive weather application integrating real-time API data.</p>
+                    <a href="#" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.8rem;">View Project</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
